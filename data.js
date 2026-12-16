@@ -23,7 +23,7 @@ const site = {
     },
     { id: "sqld", date: "2026.09", ko: "SQLD 자격 취득", en: "Earned SQLD certification" },
     {
-      id: "logistics", date: "2026.06",
+      id: "logistics", date: "2026.08",
       ko: "물류데이터·AI 활용 및 분석 아이디어 공모전 참가",
       en: "Participated in the Logistics Data & AI Utilization and Analysis Idea Competition"
     },

@@ -135,7 +135,6 @@ footer { justify-content: center; gap: 0 14px; }
 .greeting img { width: 128px; }
 #contact .links { margin-top: 0; gap: 32px; flex-wrap: nowrap; max-width: 100%; }
 #contact .links > a { color: #222222; text-decoration: underline; white-space: nowrap; }
-#contact .links > a::after { content: "↗"; display: inline-block; margin-left: .25em; font-size: .8em; }
 #contact .links > .inactive { color: var(--ink); }
 #contact .address { color: #424c55; }
 .ending footer { position: relative; padding-block: 22px 14px; }
