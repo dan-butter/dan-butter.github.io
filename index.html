@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" type="image/svg+xml" href="./assets/brand/favicon.svg">
+  <meta name="robots" content="noindex, nofollow, noimageindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danae Kang</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./data.js"></script>
+  <script defer src="./ko.js"></script>
+  <script defer src="./en.js"></script>
+  <script defer src="./main.js"></script>
+</head>
+<body id="top" data-page="index">
+  <header></header>
+  <main>
+    <section id="profile">
+      <div class="photo-column">
+        <div class="preview">
+          <div class="toolbar" aria-hidden="true">
+            <i></i><span>profile.jpg</span>
+          </div>
+        </div>
+      </div>
+      <div class="intro"></div>
+      <div class="desktop">
+        <div class="grid-selection" aria-hidden="true">
+          <i></i><i></i><i></i>
+          <i></i><i></i>
+          <i></i><i></i><i></i>
+        </div>
+        <a class="folder" href="./exploration.html">
+          <svg aria-hidden="true" focusable="false" viewBox="-15 0 230 200">
+            <defs>
+              <linearGradient id="caseTint" x2=".76" y2="1">
+                <stop stop-color="var(--disk-light)" stop-opacity=".68"/>
+                <stop offset=".38" stop-color="var(--disk-blue)" stop-opacity=".52"/>
+                <stop offset=".65" stop-color="#e5f7ff" stop-opacity=".67"/>
+                <stop offset="1" stop-color="var(--disk-blue)" stop-opacity=".65"/>
+              </linearGradient>
+              <linearGradient id="caseEdge" x2=".24" y2="1">
+                <stop stop-color="#8fc6eb"/><stop offset=".13" stop-color="#f4fdff"/>
+                <stop offset=".24" stop-color="#6aafe4"/><stop offset=".6" stop-color="#c6ecff"/>
+                <stop offset=".8" stop-color="#609fce"/><stop offset=".96" stop-color="#9fd9ff"/>
+                <stop offset="1" stop-color="#589ed1"/>
+              </linearGradient>
+              <radialGradient id="platter" cx=".52" cy=".51" r=".52">
+                <stop stop-color="#d6edfd"/><stop offset=".36" stop-color="#68a2cd"/>
+                <stop offset=".55" stop-color="#a1cff0"/><stop offset=".91" stop-color="#85b5db"/>
+                <stop offset=".97" stop-color="#6e9fc8"/><stop offset="1" stop-color="#e2f7ff"/>
+              </radialGradient>
+              <linearGradient id="glint" x2=".85" y2=".55">
+                <stop stop-color="white" stop-opacity=".7"/><stop offset=".23" stop-color="white" stop-opacity=".06"/>
+                <stop offset=".55" stop-color="#447ea9" stop-opacity=".24"/>
+                <stop offset=".83" stop-color="#e3faff" stop-opacity=".76"/><stop offset="1" stop-color="white" stop-opacity=".06"/>
+              </linearGradient>
+              <linearGradient id="steel" x2="1" y2=".16">
+                <stop stop-color="#adb3ba"/><stop offset=".17" stop-color="#d2d4d7"/>
+                <stop offset=".48" stop-color="#fafafa"/><stop offset=".74" stop-color="#d4d5d8"/>
+                <stop offset=".95" stop-color="#a8aeb5"/><stop offset="1" stop-color="#e9e9eb"/>
+              </linearGradient>
+              <pattern id="brush" width="31" height="3" patternUnits="userSpaceOnUse">
+                <path d="M0 .5H31M4 2H20" stroke="#747980" stroke-opacity=".25" stroke-width=".55"/>
+                <path d="M0 1.3H27" stroke="white" stroke-opacity=".65" stroke-width=".6"/>
+              </pattern>
+              <path id="shell" d="M3 17Q3 13 6 10L12 4Q14 2 18 2H33L36 5H176L180 2H184Q187 2 190 5L195 10Q198 13 198 18V191Q198 198 191 198H10Q3 198 3 191Z"/>
+              <clipPath id="diskBounds"><use href="#shell"/></clipPath>
+              <mask id="caseHoles">
+                <rect width="200" height="200" fill="white"/>
+                <rect x="11" y="171" width="10" height="9" rx="1.5"/>
+                <rect x="180" y="171" width="10" height="9" rx="1.5"/>
+              </mask>
+              <path id="shutter" fill-rule="evenodd" d="M55 2H158V59Q158 66 151 66H62Q55 66 55 59ZM120 14Q120 11 123 11H141Q144 11 144 14V58Q144 61 141 61H123Q120 61 120 58Z"/>
+            </defs>
+            <!-- 투명 케이스 안쪽의 원판과 금속 허브 -->
+            <g mask="url(#caseHoles)">
+              <use href="#shell" fill="url(#caseTint)"/>
+              <g clip-path="url(#diskBounds)">
+                <circle cx="100" cy="107" r="85" fill="url(#platter)" opacity=".82"/>
+                <circle cx="100" cy="107" r="84" fill="url(#glint)" stroke="#598fba" stroke-opacity=".4"/>
+                <g fill="none" stroke="white" stroke-opacity=".53">
+                  <path d="M16 108A84 84 0 0 1 72 28M183 119A84 84 0 0 1 86 190"/>
+                  <circle cx="100" cy="107" r="32" stroke-width="2"/>
+                  <circle cx="100" cy="107" r="80" stroke-opacity=".16"/>
+                </g>
+                <circle cx="100" cy="108" r="31" fill="#5086b2" opacity=".43"/>
+                <circle cx="100" cy="107" r="27" fill="url(#steel)" stroke="#7e97aa" stroke-width="1.6"/>
+                <circle cx="100" cy="107" r="25" fill="#b6c3ce" fill-opacity=".66" stroke="white"/>
+                <circle cx="100" cy="107" r="5" fill="url(#caseEdge)" stroke="#e8f6ff"/>
+                <use href="#shell" fill="url(#caseTint)" opacity=".48"/>
+                <path d="M5 17L14 8H25V60Q25 67 32 67H151Q160 67 160 58V8H185L195 17V84H6Z" fill="url(#glint)" opacity=".55"/>
+                <path d="M7 20V190M194 20V190M16 194H185" stroke="white" stroke-width="5" opacity=".48"/>
+              </g>
+              <!-- 플라스틱 가장자리와 성형선 -->
+              <g fill="none" stroke="url(#caseEdge)" stroke-width="2">
+                <use href="#shell" stroke-width="3.2"/>
+                <path d="M4 26H25V9H10M25 26V59Q25 68 32 68H152Q160 68 160 59V6M4 45H25M4 152H30Q38 152 38 161V197M174 197V152H197M187 7V24L196 28M197 34H174V44H197"/>
+                <path d="M15 85H76M124 85H186V45M25 152V172Q25 179 32 179H168Q174 179 174 173"/>
+                <rect x="10" y="170" width="12" height="11" rx="2"/>
+                <rect x="179" y="170" width="12" height="11" rx="2"/>
+                <circle cx="15" cy="18" r="4"/><circle cx="31" cy="185" r="4"/>
+              </g>
+              <path d="M4 53V135M11 196H174M196 51V150M8 11L15 4H31M38 6H55M28 67H149" fill="none" stroke="white" stroke-width="1.6" opacity=".88"/>
+            </g>
+            <!-- 셔터와 창 안쪽의 얇은 그림자 -->
+            <use href="#shutter" transform="translate(.7 1.8)" fill="#305576" opacity=".45"/>
+            <use href="#shutter" fill="url(#steel)" stroke="#778491" stroke-width="1.1"/>
+            <use href="#shutter" fill="url(#brush)"/>
+            <path d="M56 3H157M57 6V59Q57 64 63 64H151M121 60H141Q145 60 145 56V15" fill="none" stroke="white" stroke-width="1.4" opacity=".85"/>
+          </svg>
+          Explorations
+        </a>
+        <div class="note" lang="en">
+          <span aria-hidden="true">×</span>
+          <span class="note-file">input.txt</span>
+          <span class="note-file work-file">work.txt</span>
+          <pre class="work-art">　 ∧_∧ ♪
+　( 'ω' )
+＿(_つ/￣￣￣/＿
+　 ＼/　　　/
+　　　￣￣￣</pre>
+          <span class="prompt" aria-hidden="true">&gt;_</span>
+          <div class="input-hint">
+            <span>Input</span>
+            <span class="directions">↑ ↑ ↓ ↓ ← → ← →</span>
+            <span class="keys">B A <kbd>Enter</kbd></span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="interests"></section>
+    <section id="news"></section>
+    <section id="publications"></section>
+    <section id="experience"></section>
+    <section id="projects"></section>
+    <section id="scholarships"></section>
+    <section id="certifications"></section>
+  </main>
+  <div class="ending">
+    <div id="contact" role="region" aria-label="Contact"></div>
+    <footer></footer>
+  </div>
+</body>
+</html>
